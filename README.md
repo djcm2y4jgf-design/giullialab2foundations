@@ -51,7 +51,7 @@ Open `http://127.0.0.1:8000/` from the same machine.
 | --- | --- |
 | 6 | Culture and Case Study discuss access, identity, representation, and recognition. |
 | 7 | Culture discusses participatory practices and connects text, illustrations, and clip links. |
-| 8 | Resources explains curation. Case Study considers platform circulation, attribution, and representation. |
+| 8 | Resources annotates selected sources. Case Study considers platform circulation, attribution, and representation. |
 | 9 | Culture and Case Study discuss future AI and immersive media possibilities and their risks. |
 
 ## Local verification
@@ -64,7 +64,7 @@ Open `http://127.0.0.1:8000/` from the same machine.
 | Zoom and text resizing | All pages passed a 200% zoom-equivalent layout check using a 720 CSS px viewport at device scale 2 and a separate 200% text-size check. Browser-menu zoom remains untested. |
 | Contrast | White on primary blue was 7.08:1. Blue on the neutral background was 6.60:1. Charcoal on yellow was 9.10:1. Caption text on the neutral background was 6.91:1. |
 | Runtime | No JavaScript or console errors were observed in the browser run. No third-party requests were made during page load. |
-| Source links and media | All ten external URLs match the guide. The cloud proxy returned CONNECT 403 for the reporting, manual, W3C, and TikTok destinations. Destination status and live playback remain unverified. All six supplied attachments decoded locally with FFmpeg. |
+| Source links and media | The nine external URLs on the site match the guide. The cloud proxy returned CONNECT 403 for the reporting, W3C, and TikTok destinations. Destination status and live playback remain unverified. All six supplied attachments decoded locally with FFmpeg. |
 
 ## Publishing after approval
 
