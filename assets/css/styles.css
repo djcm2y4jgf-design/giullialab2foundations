@@ -94,6 +94,7 @@ nav a:hover, nav a[aria-current="page"] { text-decoration: underline; text-decor
 .media-entry { background: var(--neutral); border-left: 4px solid var(--blue); padding: clamp(16px, 3vw, 24px); }
 .reading .media-entry { margin-top: 24px; }
 .media-entry .caption { margin-bottom: 0; }
+.case-video { display: block; width: min(100%, 360px); height: auto; margin: 16px auto; background: var(--ink); }
 .highlight { background: var(--yellow); padding: clamp(24px, 4vw, 48px); border-radius: 12px; }
 .highlight h2, .highlight a { color: var(--ink); }
 .question { margin-top: 24px; width: fit-content; }

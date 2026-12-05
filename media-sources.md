@@ -18,14 +18,14 @@ The normalized vector copies trim the surrounding canvas. The two WebP photograp
 
 ## Video
 
-The site links to the six original TikTok URLs supplied in the guide. Each is a source link, with no player, poster, or hosted video in the checkout. Source cards say “Source: TikTok.” Permission to rehost the clips or soundtracks has not been established. The cloud proxy denied access to TikTok, so destination posts, uploaders, depicted identities, and playback are unverified. Watermarks and in-frame names in the local copies are not treated as verified attribution.
+The site links to the six original TikTok URLs supplied in the guide. The principal Case Study example uses the MP4 supplied and uploaded by Giullia, with its original TikTok link below the player. The other examples use source links. Source cards say “Source: TikTok.” The cloud proxy denied access to TikTok, so destination posts, uploaders, depicted identities, and playback are unverified. Watermarks and in-frame names in the local copies are not treated as verified attribution.
 
 | Supplied local file | Placement | Caption and verification status | Original URL |
 | --- | --- | --- | --- |
 | Carnaval - Recife Antigo.MP4 | Home, A glimpse of local celebration | Sampled frames show an outdoor crowd at night. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPha3XS/) |
 | Frevo - Rua do Bom Jesus.MP4 | Culture, first Frevo example | Sampled frames show dancers with umbrellas on a cobbled street. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPhx3Ak/) |
 | Frevo - Olinda.MP4 | Culture, second Frevo example | Sampled frames show dancers with umbrellas filmed from above. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPhU5eU/) |
-| Jamal - Brega Funk.MP4 | Case Study, after What happened | Sampled frames show dancers outdoors and Portuguese overlay text. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPkNxos/) |
+| Jamal - Brega Funk.MP4 | Case Study, after What happened. Player uses `assets/videos/jamal-brega-funk.mp4`. | Sampled frames show dancers outdoors and Portuguese overlay text. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPkNxos/) |
 | Jamal - Brega Funk Mundo.MP4 | Case Study, after Why it matters | Sampled frames show a compilation with English overlay text. Site provides an editorial description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPh3yBR/) |
 | Anderson Neiff - Brega Funk.MP4 | Resources, Related video example | Sampled frames show a stage performance. Performer identity remains unverified. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPhfj4u/) |
 

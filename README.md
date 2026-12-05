@@ -69,8 +69,8 @@ Open `http://127.0.0.1:8000/` from the same machine.
 ## Publishing after approval
 
 1. Review the proposed changes and confirm image permissions in the Canva project records.
-2. Check the supplied external links in a signed-out browser. Confirm the TikTok destinations, uploader credits, and playback. Keep the source-link approach unless an embed can be verified.
+2. Check the supplied external links in a signed-out browser. Confirm the TikTok destinations, uploader credits, and playback. Check the Case Study MP4 player and its original TikTok fallback.
 3. Once the intended branch contains the approved changes, open the repository’s **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, choose the approved branch and **/ (root)**, and save.
 4. When GitHub Pages reports the build complete, open the URL it provides. Check the five pages, relative assets, citations, and media links at that project URL.
 
-The academic brief, reflection, and local video copies are outside the site files.
+The academic brief, reflection, and other local video copies are outside the site files.
