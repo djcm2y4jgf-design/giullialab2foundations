@@ -18,18 +18,18 @@ The normalized vector copies trim the surrounding canvas. The two WebP photograp
 
 ## Video
 
-The site links to the six original TikTok URLs supplied in the guide. The principal Case Study example uses the MP4 supplied and uploaded by Giullia, with its original TikTok link below the player. The other examples use source links. Source cards say “Source: TikTok.” The cloud proxy denied access to TikTok, so destination posts, uploaders, depicted identities, and playback are unverified. Watermarks and in-frame names in the local copies are not treated as verified attribution.
+The six players use the supplied MP4s byte for byte. The previously published Jamal clip was already in the repository. The other five came from the original attachments. Posting-account credits come from Giullia’s brief and do not identify rights holders. The cloud proxy blocked independent checks of the live TikTok posts.
 
-| Supplied local file | Placement | Caption and verification status | Original URL |
-| --- | --- | --- | --- |
-| Carnaval - Recife Antigo.MP4 | Home, A glimpse of local celebration | Sampled frames show an outdoor crowd at night. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPha3XS/) |
-| Frevo - Rua do Bom Jesus.MP4 | Culture, first Frevo example | Sampled frames show dancers with umbrellas on a cobbled street. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPhx3Ak/) |
-| Frevo - Olinda.MP4 | Culture, second Frevo example | Sampled frames show dancers with umbrellas filmed from above. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPhU5eU/) |
-| Jamal - Brega Funk.MP4 | Case Study, after What happened. Player uses `assets/videos/jamal-brega-funk.mp4`. | Sampled frames show dancers outdoors and Portuguese overlay text. Site provides a visual description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPkNxos/) |
-| Jamal - Brega Funk Mundo.MP4 | Case Study, after Why it matters | Sampled frames show a compilation with English overlay text. Site provides an editorial description. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPh3yBR/) |
-| Anderson Neiff - Brega Funk.MP4 | Resources, Related video example | Sampled frames show a stage performance. Performer identity remains unverified. Speech and captions unverified. | [TikTok source](https://vt.tiktok.com/ZSsPhfj4u/) |
+| Supplied filename | Website asset | Page | TikTok posting account | Source |
+| --- | --- | --- | --- | --- |
+| Carnaval - Recife Antigo.MP4 | `assets/videos/carnaval-recife-antigo.mp4` | Index | @enailujp | [Original post](https://vt.tiktok.com/ZSsPha3XS/) |
+| Frevo - Rua do Bom Jesus.MP4 | `assets/videos/frevo-rua-bom-jesus.mp4` | Culture | @nicemarinho5 | [Original post](https://vt.tiktok.com/ZSsPhx3Ak/) |
+| Frevo - Olinda.MP4 | `assets/videos/frevo-olinda.mp4` | Culture | @carnavalempe | [Original post](https://vt.tiktok.com/ZSsPhU5eU/) |
+| Jamal - Brega Funk.MP4 | `assets/videos/jamal-brega-funk.mp4` | Case Study | @cortesdojamaldacapital | [Original post](https://vt.tiktok.com/ZSsPkNxos/) |
+| Jamal - Brega Funk Mundo.MP4 | `assets/videos/jamal-brega-funk-mundo.mp4` | Case Study | @series.fedits | [Original post](https://vt.tiktok.com/ZSsPh3yBR/) |
+| Anderson Neiff - Brega Funk.MP4 | `assets/videos/anderson-neiff-brega-funk.mp4` | Resources | @Karoline.carvalho56 | [Original post](https://vt.tiktok.com/ZSsPhfj4u/) |
 
-All six attached clips were readable by FFmpeg as portrait H.264 video with AAC audio. The visual descriptions are based on sampled frames. Verify playback, uploader credit, and any caption or transcript requirements against the live posts before changing the source links to embeds.
+Each player has a WebP poster from its own clip, an English editorial caption, a visual description, and the original TikTok link. The editorial captions describe the examples. Speech and lyrics have not been independently transcribed.
 
 ## Font
 

@@ -9,7 +9,8 @@ A Foundations of Digital Media project by Giullia Santos. The site connects Reci
 | `index.html`, `about.html`, `culture.html`, `case-study.html`, `resources.html` | Five independent pages with shared navigation |
 | `assets/css/styles.css` | Pernambuco palette, typography, responsive layout, focus and motion rules |
 | `assets/js/main.js` | Mobile menu enhancement. Navigation remains available without JavaScript. |
-| `assets/images/` | Optimized website artwork and photographs. The original SVGs remain at the root. |
+| `assets/images/` | Optimized artwork, photographs, and video posters. The original SVGs remain at the root. |
+| `assets/videos/` | Six supplied portrait MP4s used by the local players. |
 | `assets/fonts/lovelo-black.otf` | Unmodified Lovelo Black font supplied with a license allowing web embedding |
 | `media-sources.md` | Image and video credit register, source URLs, permission basis, and verification status |
 | `.nojekyll` | Plain static hosting on GitHub Pages |
@@ -69,8 +70,8 @@ Open `http://127.0.0.1:8000/` from the same machine.
 ## Publishing after approval
 
 1. Review the proposed changes and confirm image permissions in the Canva project records.
-2. Check the supplied external links in a signed-out browser. Confirm the TikTok destinations, uploader credits, and playback. Check the Case Study MP4 player and its original TikTok fallback.
+2. Check the supplied external links in a signed-out browser. Confirm the TikTok destinations, uploader credits, and playback. Check all six MP4 players and their original TikTok fallback links.
 3. Once the intended branch contains the approved changes, open the repository’s **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, choose the approved branch and **/ (root)**, and save.
 4. When GitHub Pages reports the build complete, open the URL it provides. Check the five pages, relative assets, citations, and media links at that project URL.
 
-The academic brief, reflection, and other local video copies are outside the site files.
+The academic brief and reflection are outside the site files.
